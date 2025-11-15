@@ -1,6 +1,3 @@
-// src/screens/FormScreen.tsx
-// Concept: controlled TextInput, basic validation, and showing an Alert.
-
 import React, { useState } from "react";
 import {
   Alert,

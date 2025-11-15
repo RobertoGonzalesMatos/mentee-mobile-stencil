@@ -1,6 +1,3 @@
-// src/screens/CounterScreen.tsx
-// Concept: useState for local state, and Button press handlers.
-
 import React, { useState } from "react";
 import { Button, StyleSheet, Text, View } from "react-native";
 

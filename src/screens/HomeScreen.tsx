@@ -1,7 +1,3 @@
-// src/screens/HomeScreen.tsx
-// Purpose: Explain what this project is and what each tab teaches.
-// This is like an in-app README for your mentees.
-
 import React from "react";
 import { ScrollView, StyleSheet, Text, View } from "react-native";
 

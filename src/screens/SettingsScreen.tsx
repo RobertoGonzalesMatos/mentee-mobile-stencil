@@ -1,6 +1,3 @@
-// src/screens/SettingsScreen.tsx
-// Concept: Switch components, simple "preferences"-like state.
-
 import React, { useState } from "react";
 import {
   StyleSheet,
@@ -50,11 +47,6 @@ const SettingsScreen: React.FC = () => {
           thumbColor={Platform.OS === "android" ? "#fff" : undefined}
         />
       </View>
-
-      <Text style={styles.hint}>
-        Exercise: show a message at the bottom that changes depending on the
-        darkMode / notifications values.
-      </Text>
     </ScrollView>
   );
 };
