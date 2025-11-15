@@ -1,0 +1,16 @@
+# How to Run This Project
+
+## 1. Install dependencies
+
+run: npm install
+
+2. Start the Expo development server
+
+npx expo start
+
+3. Open the app on your phone
+   Install Expo Go from the App Store
+
+Connect your phone and computer to the same Wi-Fi
+
+Scan the QR code shown by Expo
